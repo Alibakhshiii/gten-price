@@ -1,9 +1,9 @@
 {
  "app": {
-  "versionCode": 22,
-  "versionName": "۱٫۲۱",
+  "versionCode": 23,
+  "versionName": "۱٫۲۲",
   "apk": "https://raw.githubusercontent.com/Alibakhshiii/gten-price/main/GTEN-price.apk",
-  "notes": "صداهای ظریف و لوکس به برنامه اضافه شد؛ از تنظیمات می‌توانید خاموشش کنید."
+  "notes": "صدای ورود به برنامه: روشن‌شدن تراکتور! از تنظیمات می‌توانید صدا را خاموش کنید."
  },
  "priceList": {
   "count": 242,
