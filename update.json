@@ -1,9 +1,9 @@
 {
  "app": {
-  "versionCode": 23,
-  "versionName": "۱٫۲۲",
+  "versionCode": 24,
+  "versionName": "۱٫۲۳",
   "apk": "https://raw.githubusercontent.com/Alibakhshiii/gten-price/main/GTEN-price.apk",
-  "notes": "صدای ورود به برنامه: روشن‌شدن تراکتور! از تنظیمات می‌توانید صدا را خاموش کنید."
+  "notes": "صدای ورود به برنامه: استارت واقعی موتور دیزل. از تنظیمات می‌توانید صدا را خاموش کنید."
  },
  "priceList": {
   "count": 242,
